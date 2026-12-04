@@ -12,7 +12,10 @@ Practical note: if you add OpenRouter (or any router) to your stack, give the ro
 
 Terms from the same digest: prompt canary tokens are a unique secret inside a prompt that shows whether it leaked further down the chain; OpenRouter now returns an endpoint to ZDR only after verification (ZDR eligibility).
 
+Nov 27 update: the methods digest noted that Novita and StreamLake market "ZDR" but actually route to ByteDance Ark ([post](https://kendell.dev/blog/arkwrapper/)). See also METH-238.
+
 ## Sources
 
 - [Dragos: canary tokens in the AI supply chain](https://dragos.com/blog/ai-supply-chain-security-canary-tokens)
 - [OpenRouter: data-processing incidents](https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/)
+- [Novita/StreamLake as ByteDance Ark wrappers](https://kendell.dev/blog/arkwrapper/)

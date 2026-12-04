@@ -6,8 +6,9 @@ An agent runs a block of code with several write actions, the block fails in the
 
 ## Details
 
-From the Nov 25 methods digest.
+From the Nov 25 methods digest. Dec 2 update: a new paper (arXiv 2612.00565, METH-267) gives more numbers on the same theme: checking the whole repair plan blocked all 56 double charges in the test, and safe completion rose from 72.8% to 80.7%.
 
 ## Sources
 
 - [When an agent fix causes harm](https://arxiv.org/abs/2611.31554)
+- [Repair-plan guardrail numbers (METH-267)](https://arxiv.org/abs/2612.00565)
