@@ -6,8 +6,10 @@ Code-review benchmarks rely on outside labelers and on a fixed set of problems. 
 
 ## Details
 
-From the Nov 23 methods digest.
+From the Nov 23 methods digest. Nov 30 update: the same revealed-preference idea shows up in the field. Uber's uReview marked 75% of comments as useful (field study). Cursor reports that Bugbot's resolution rate rose from 52% to 78% (vendor measurement). The practical filter is to publish only high-confidence comments, then measure how many were treated by merge.
 
 ## Sources
 
 - [CodeReviewBench](https://arxiv.org/abs/2611.26942)
+- [Uber uReview: 75% of comments marked useful](https://www.uber.com/us/en/blog/ureview/)
+- [Cursor Bugbot: resolution rate 52% to 78%](https://cursor.com/blog/bugbot-learning)

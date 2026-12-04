@@ -2,7 +2,7 @@
 
 ## Summary
 
-A business ontology built from the database and served to agents over MCP, an ontology layer over MCP that keeps a change only if a before-and-after test shows it helps, and a design-the-ontology-first path into a Neo4j graph. Nov 22 update: auto-ontology is still very active (about 14,000 stars) and serves agents a map of business terms to tables, joins and metrics, with the SQL and steps in every answer.
+A business ontology built from the database and served to agents over MCP, an ontology layer over MCP that keeps a change only if a before-and-after test shows it helps, and a design-the-ontology-first path into a Neo4j graph. Nov 22 update: auto-ontology is still very active (about 14,000 stars) and serves agents a map of business terms to tables, joins and metrics, with the SQL and steps in every answer. Nov 29 update: Auto Ontology 1.3 replaces a LangGraph pipeline with one budgeted ReAct loop (24 tool calls, 10 SQL runs) and refuses to guess from the wrong table.
 
 ## Details
 
@@ -19,9 +19,17 @@ NVIDIA/auto-ontology builds a business ontology from your database's structure. 
 - Next step: run the Docker quick start on the sample database and ask 5 of your own business-style questions. For: architects and devs.
 - Why it matters: this is the structured-data half of a company brain, the part document search can't cover.
 
+### Nov 29 update: NVIDIA Auto Ontology 1.3
+
+- What changed: it replaces a LangGraph pipeline with one budgeted ReAct loop (24 tool calls, 10 SQL runs) and refuses to guess from the wrong table.
+- Storage and serving: everything is still stored in Postgres and served through MCP, CLI and REST.
+- Vendor claims: up to 20% more accuracy, 4× fewer tokens, and first place on BEAVER.
+- Next step: pilot, medium effort — run it on one internal database against your existing text-to-SQL.
+
 ## Sources
 
 - [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology)
 - [EvoOntology](https://github.com/ruc-datalab/EvoOntology)
 - [EvoOntology paper](https://arxiv.org/abs/2609.15779)
 - [ontosmith](https://github.com/Dongbumlee/ontosmith)
+- [NVIDIA Auto Ontology 1.3](https://github.com/NVIDIA/auto-ontology/releases/tag/v1.3.0)

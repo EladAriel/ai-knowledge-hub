@@ -10,7 +10,7 @@ Based on raskell's early open reference build from Nov 16 (Go, Apache-2.0). This
 
 Who owns it: Architects define the observation-versus-entity split and the matching order. Devs store the basis and confidence on every inferred link. Product and the owning team confirm low-confidence links.
 
-See also EVAL-045 (enrichment stability test).
+See also EVAL-045 (enrichment stability test). Dec 2 update: the enrichment angle in PIPE-047 is about time: when a fact changes, close the old value with a valid-until date, add the new one with its source, and mark conflicts as disputed instead of overwriting. The changed-fact test is EVAL-055.
 
 ## Sources
 
