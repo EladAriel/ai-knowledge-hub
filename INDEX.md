@@ -4,13 +4,13 @@
 
 | Index file | Item folder | Topic | ID prefix | Items |
 |---|---|---|---|---|
-| [knowledge/pipelines.md](knowledge/pipelines.md) | `knowledge/pipelines/` | AI Pipelines | `PIPE-NNN` | 48 |
-| [knowledge/evals.md](knowledge/evals.md) | `knowledge/evals/` | AI Evals | `EVAL-NNN` | 56 |
-| [knowledge/methods.md](knowledge/methods.md) | `knowledge/methods/` | AI Methods & Techniques | `METH-NNN` | 282 |
+| [knowledge/pipelines.md](knowledge/pipelines.md) | `knowledge/pipelines/` | AI Pipelines | `PIPE-NNN` | 56 |
+| [knowledge/evals.md](knowledge/evals.md) | `knowledge/evals/` | AI Evals | `EVAL-NNN` | 64 |
+| [knowledge/methods.md](knowledge/methods.md) | `knowledge/methods/` | AI Methods & Techniques | `METH-NNN` | 336 |
 | [knowledge/devex.md](knowledge/devex.md) | `knowledge/devex/` | DevEx for AI | `DEVX-NNN` | 102 |
 | [knowledge/tools-and-repos.md](knowledge/tools-and-repos.md) | `knowledge/tools-and-repos/` | Tools & Repos | `TOOL-NNN` | 53 |
 
-Total: 541 items.
+Total: 611 items.
 
 Ids are a per-topic prefix plus a 3-digit number. They are stable: never renumbered or reused. New items take the next free number.
 

@@ -12,6 +12,8 @@ Related: METH-090 studies a query-specific rerank window, not this fixed sweep o
 
 Effort: under a day.
 
+Dec 5 update: EVAL-058 is a different check — a with-versus-without paired A/B of the reranker, with a bootstrap noise test, not a sweep of pool size. This item stays the depth sweep.
+
 ## Sources
 
 - [Rerank once per search step (METH-213)](https://arxiv.org/abs/2611.32917)

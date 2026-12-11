@@ -12,6 +12,8 @@ Who owns it: Architects define the valid-from / valid-until fields and the dispu
 
 See also PIPE-037, EVAL-045 (enrichment stability), EVAL-055 (changed-fact test), METH-145 (DISCERN: keep dates and decide when reading) and METH-265 (OntoGr Agent Memory).
 
+Dec 10 update: the enrichment angle is a new item, PIPE-056 (a versioned rulebook for entity rules: store the rulebook version on every extracted entity, and re-extract only the affected types when a rule changes). The injection marker test is EVAL-064.
+
 ## Sources
 
 - [PIPE-010: enrichment (extraction + entity resolution)](https://github.com/EladAriel/ai-knowledge-hub/blob/main/knowledge/pipelines/PIPE-010.md)

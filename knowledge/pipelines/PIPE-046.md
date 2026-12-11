@@ -12,6 +12,9 @@ Who owns it: Architects define the join-and-merge rule and how page numbers are 
 
 See also PIPE-036, EVAL-053 (table cells and headers in the top 5 chunks) and EVAL-054 (cross-page tables after parsing). DocSEAM (METH-258) is a research module that lets each page see its neighbors; the source note says to use the idea, not the code.
 
+Dec 9 update: the parsing-and-chunking angle is a new item, PIPE-055 (keep the parsed source text and the character offsets of every chunk and extracted quote). The quote check is EVAL-063.
+
 ## Sources
 
 - [Page breaks before chunking (Dec 1; see METH-258)](https://arxiv.org/abs/2611.34420)
+- [Parsing angle: offsets for quotes (PIPE-055)](https://arxiv.org/abs/2612.09958)

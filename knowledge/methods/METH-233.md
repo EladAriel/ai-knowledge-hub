@@ -8,6 +8,9 @@ When an agent calls a tool through a service account, the identity of the person
 
 Reported Nov 28. See also PIPE-030 (two identities) and METH-225 (AWS Enterprise-Managed Authorization).
 
+Dec 4 update: Salesforce Agent Identity and AWS Context are now generally available (METH-284). The same user ∩ agent check, plus a logged agent actor, is becoming the vendor standard. This item stays the Snap MCP Gateway pattern.
+
 ## Sources
 
 - [Snap MCP Gateway](https://eng.snap.com/mcp-gateway)
+- [Vendor GA of agent identity (see METH-284)](https://www.salesforce.com/news/stories/agent-identity-business-context/)
