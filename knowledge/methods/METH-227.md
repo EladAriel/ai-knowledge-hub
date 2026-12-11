@@ -8,6 +8,9 @@ Dell's internal search agent, which covers Confluence, Jira and GitHub, kept fai
 
 Reported Nov 28.
 
+Dec 5 update: Harvey fine-tuned both the embedder and the reranker on legal questions and showed the gain in the agent's citations (METH-291). The source note says it is the same idea as this Dell item, with the new evidence in the agent answers. This item stays the Dell Confluence/Jira/GitHub case.
+
 ## Sources
 
 - [Dell: fine-tune enterprise RAG embeddings](https://www.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/)
+- [Harvey domain fine-tune now on METH-291](https://www.harvey.ai/blog/fine-tuning-retrieval-models-for-legal-research)

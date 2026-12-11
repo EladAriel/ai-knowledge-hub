@@ -54,6 +54,8 @@ Search and summarize only. Never edit files. Return file paths with line numbers
 
 Credit: both mods come from Anthropic's docs.
 
+Dec 7 update: a Dec 7 review gives the same Explore-on-Haiku file (`~/.claude/agents/explore.md` with `model: haiku` and `tools: Read, Grep, Glob`) and new numbers from arXiv 2612.02273: with cheaper, read-only helpers that close after each task, median cost fell 13% on issue fixing and 45–83% on code review, with no significant change in quality, because the main agent repeated fewer commands and looped less at the end. The how-to on this item is unchanged. The study and the cheap-helpers practice are also on METH-312.
+
 ## Sources
 
 - [subagent docs](https://code.claude.com/docs/en/sub-agents)
@@ -61,3 +63,4 @@ Credit: both mods come from Anthropic's docs.
 - [model config](https://code.claude.com/docs/en/model-config)
 - [@enjinxyz on X](https://x.com/enjinxyz/status/2120504313537589359)
 - [@bebuu_ai on X](https://x.com/bebuu_ai/status/2120402764715188533)
+- [cheap read-only helpers (Explore on Haiku)](https://arxiv.org/abs/2612.02273)

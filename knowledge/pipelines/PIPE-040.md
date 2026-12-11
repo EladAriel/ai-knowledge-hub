@@ -10,6 +10,9 @@ This differs from earlier retrieval angles (PIPE-004, PIPE-013, PIPE-022, PIPE-0
 
 See also METH-213 (rerank once per search step, against both the original question and the sub-question) and EVAL-048 (rerank depth sweep).
 
+Dec 5 update: the retrieval angle (PIPE-050) and the Root Cause / decision-model evidence (METH-292) partly correct this tip. A wide 50–100 pool plus a reranker is not always a gain: on two science sets, small open rerankers did not beat hybrid search beyond noise, and a larger k made one set worse. Ship the reranker only if the paired test (EVAL-058) beats noise and the extra latency is acceptable. The practice on this item is otherwise unchanged.
+
 ## Sources
 
 - [Rerank once per search step (METH-213)](https://arxiv.org/abs/2611.32917)
+- [Reranker must earn its place (see PIPE-050, METH-292)](https://arxiv.org/abs/2611.35121)

@@ -29,3 +29,4 @@ question + asker's identity -> plan sub-queries -> hybrid search over a navigati
 - [Airbnb](https://arxiv.org/abs/2610.14428)
 - [Memory Echo](https://arxiv.org/abs/2610.17763)
 - [company-brain permissions](https://github.com/supermemoryai/company-brain/blob/main/docs/guide/permissions.md)
+- [Time-consistent evidence and freshness gate (see PIPE-051)](https://arxiv.org/abs/2612.01400)
