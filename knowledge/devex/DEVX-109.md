@@ -1,0 +1,15 @@
+# DEVX-109: Rethinking Claude Code best practices (claude.dev article, Dec 16)
+
+## Summary
+
+Claude Code sessions now run for hours, often several at once, so steering with the prompt and approving almost every tool call no longer keeps the work safe or high quality. The fix is to move that work into your setup: trim outdated CLAUDE.md rules, let auto mode approve commands, deny what you can't undo, run commands in a sandbox, and make each session pass your own checks. The trade-off is that you step out of the loop, so the model, Claude Code, or the environment has to do the steering, approving, and checking. Yes, if you run long Claude Code sessions. Start with /doctor prompt-audit, which flags CLAUDE.md and skill instructions the current model no longer needs and changes nothing until you say so. Remove ALL-CAPS IMPORTANT rules and descriptions of your code from CLAUDE.md, since newer models can apply those rules too widely. Put checks a tool can enforce, like formatting, in a linter or hook instead of the prompt. Check old "don't ask again" allow rules with /permissions, because a rule like Bash(git push *) also lets git push --force through.
+
+## Details
+
+Reported Dec 17 (claude.dev article, Dec 16).
+
+A fuller summary of the article (Dec 17): 1) Steering: run /doctor prompt-audit and /context; cut folder descriptions, "think hard" lines (use effort levels), old bug workarounds, step-by-step recipes (move to skills) and anything a linter can enforce; keep only what Claude cannot see in code, plus test commands and a short "why"; move hard rules into deny rules, hooks or CI. 2) Approving: auto mode is the default, and a second classifier blocked 89% of planted dangerous commands vs 14% for humans clicking prompts; audit old allow rules with /permissions; set trusted repos and hosts with /auto-mode-setup keeping "$defaults"; add deny rules for .env and secrets, git reset --hard, git clean, gh pr merge, and home-folder SSH or AWS keys; turn on /sandbox; use cloud sessions (claude --cloud) for multi-hour runs. 3) Checking: write small acceptance tests first and block edits to them with a deny rule; a verify skill or /verify; a Stop hook running scripts/check.sh, failures exit 2 so Claude loops back, cap retries at three; the same CI on every PR; CODEOWNERS and branch rules on tests, hooks, settings and CI files; /autofix-pr; a fresh Claude session reviews every PR with /code-review, /security-review and a short REVIEW.md capping style nits at five. 4) Orchestrating: Claude Code Projects (beta) coordinator with parallel cloud threads, /schedule, Claude Tag in Slack; cloud project threads do not load repo deny rules or hooks, so put rules in project instructions and rely on CI. The post ends with a setup prompt to audit all ten pieces. Verdict there: act on it, starting with /doctor prompt-audit and /permissions, then deny rules and a Stop hook in the main repo.
+
+## Sources
+
+- [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/)

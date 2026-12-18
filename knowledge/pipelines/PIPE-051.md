@@ -12,9 +12,13 @@ Who owns it: Architects require valid_at and version on every chunk returned to 
 
 See also METH-175 (StaleBench) and EVAL-015 (canary freshness).
 
+Dec 14 update: the answer-layer angle is a new row, PIPE-060 (put the user's known rules and preferences in a short "must apply" block at the top of the answer prompt, not mixed in with other retrieved memories). The know vs. act eval is EVAL-069.
+
 ## Sources
 
 - [PIPE-005: agent and answer layer](https://github.com/EladAriel/ai-knowledge-hub/blob/main/knowledge/pipelines/PIPE-005.md)
 - [METH-297: Answers built from records that don't match in time](https://github.com/EladAriel/ai-knowledge-hub/blob/main/knowledge/methods/METH-297.md)
 - [METH-298: Answer, check, ask, or refuse? A freshness check matters most](https://github.com/EladAriel/ai-knowledge-hub/blob/main/knowledge/methods/METH-298.md)
 - [EVAL-059: 4-way decision test (answer, re-check, ask, refuse)](https://github.com/EladAriel/ai-knowledge-hub/blob/main/knowledge/evals/EVAL-059.md)
+- [PIPE-060: agent/answer layer — put the user's rules in a short "must apply" block](https://github.com/EladAriel/ai-knowledge-hub/blob/main/knowledge/pipelines/PIPE-060.md)
+- [EVAL-069: know vs. act](https://github.com/EladAriel/ai-knowledge-hub/blob/main/knowledge/evals/EVAL-069.md)
