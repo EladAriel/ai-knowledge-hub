@@ -12,6 +12,8 @@ Who owns it: Architects require a source-doc-ID field on every derived item and 
 
 See also PIPE-026, PIPE-035 (record deletions instead of dropping them), METH-229 (KnowledgeClaw: facts remember their source files) and EVAL-056.
 
+Dec 11 update: the indexing angle is a new row, PIPE-057 (index relationships, not just text: save shared fields such as owner, team, customer, linked tickets and tags, and rank related docs by shared values). The related-doc lookup eval is EVAL-065; another eval from the same day is the MemCtrl memory-control check, EVAL-066.
+
 ## Sources
 
 - [PIPE-011: indexing with alias switch and rollback](https://github.com/EladAriel/ai-knowledge-hub/blob/main/knowledge/pipelines/PIPE-011.md)
@@ -19,3 +21,6 @@ See also PIPE-026, PIPE-035 (record deletions instead of dropping them), METH-22
 - [PIPE-029: indexing (hybrid index, compression tuned on your data, filter in-query)](https://github.com/EladAriel/ai-knowledge-hub/blob/main/knowledge/pipelines/PIPE-029.md)
 - [PIPE-038: indexing — filter during the search, and keep a raw-text field](https://github.com/EladAriel/ai-knowledge-hub/blob/main/knowledge/pipelines/PIPE-038.md)
 - [PIPE-026: end-to-end search plus a compiled wiki](https://github.com/EladAriel/ai-knowledge-hub/blob/main/knowledge/pipelines/PIPE-026.md)
+- [PIPE-057: indexing — index relationships, not just text (shared fields for related docs)](https://github.com/EladAriel/ai-knowledge-hub/blob/main/knowledge/pipelines/PIPE-057.md)
+- [EVAL-065: related-doc lookup](https://github.com/EladAriel/ai-knowledge-hub/blob/main/knowledge/evals/EVAL-065.md)
+- [EVAL-066: MemCtrl memory-control check](https://github.com/EladAriel/ai-knowledge-hub/blob/main/knowledge/evals/EVAL-066.md)
